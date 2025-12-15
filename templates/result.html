@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+    <h2>Analysis Result</h2>
+
+    <p><b>Total Sales:</b> ₹{{ total_sales }}</p>
+    <p><b>Total Profit / Loss:</b> ₹{{ total_profit }}</p>
+
+    <h3>Product-wise Sales</h3>
+    <img src="{{ url_for('static', filename='product_sales.png') }}">
+
+    <h3>Profit Trend</h3>
+    <img src="{{ url_for('static', filename='profit_trend.png') }}">
+
+    <h3>Sales Data Table</h3>
+    {{ table | safe }}
+
+    <br><br>
+    <a href="/">Go Back</a>
+</body>
+</html>
